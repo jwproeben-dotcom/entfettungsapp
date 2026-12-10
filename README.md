@@ -1,0 +1,2 @@
+# Entfettungsapp
+Eine statische, deutschsprachige mobile Ernährungs-PWA. Keine Build-Dependencies. Die Dateien in `dist/` können über einen HTTPS-Webserver oder GitHub Pages veröffentlicht werden. Lokale Daten liegen im Browser; JSON-Backup verfügbar. Die Open-Food-Facts-Suche ist optional und benötigt eine Internetverbindung. Generische lokale Nährwerte sind Schätzungen. Keine medizinische Beratung. Kamera-Barcodeerkennung nur in unterstützten Browsern.
